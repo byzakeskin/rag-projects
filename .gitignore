@@ -1,0 +1,11 @@
+# Sanal ortam: requirements.txt ile yeniden kurulur
+.venv/
+
+# Gizli bilgiler: API anahtarı asla GitHub'a gitmemeli
+.env
+
+# Vektör veritabanı: kod çalışınca yeniden oluşur
+chroma_db/
+
+# Python'un geçici dosyaları
+__pycache__/

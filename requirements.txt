@@ -1,0 +1,11 @@
+# Embedding: metni sayılara çevirir
+sentence-transformers>=6.0
+
+# Vektör veritabanı: sayıları saklar ve arar
+chromadb>=1.5
+
+# Generation: Claude'a bağlanıp cevabı alır
+anthropic>=1.0
+
+# API anahtarını .env dosyasından okur
+python-dotenv>=1.0
