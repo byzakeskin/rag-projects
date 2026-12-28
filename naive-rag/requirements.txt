@@ -1,11 +1,11 @@
-# Embedding: metni sayılara çevirir
+# Embedding: turns text into vectors
 sentence-transformers>=6.0
 
-# Vektör veritabanı: sayıları saklar ve arar
+# Vector database: stores and searches vectors
 chromadb>=1.5
 
-# Generation: Claude'a bağlanıp cevabı alır
+# Generation: sends the prompt to Claude and gets the answer
 anthropic>=1.0
 
-# API anahtarını .env dosyasından okur
+# Loads the API key from the .env file
 python-dotenv>=1.0
