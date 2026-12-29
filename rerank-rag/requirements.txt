@@ -1,0 +1,11 @@
+# Embedding and reranking: turns text into vectors and scores chunks
+sentence-transformers>=6.0
+
+# Vector database: stores and searches vectors
+chromadb>=1.5
+
+# Generation: sends the prompt to Claude and gets the answer
+anthropic>=1.0
+
+# Loads the API key from the .env file
+python-dotenv>=1.0
