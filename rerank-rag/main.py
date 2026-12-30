@@ -1,20 +1,22 @@
 import anthropic
 
 from generator import generate_answer
+from reranker import CANDIDATES, rerank
 from vector_store import search
 
 
 # Run the full RAG flow for one question
 def ask(question):
-    matches = search(question)
-    if not matches:
+    candidates = search(question, top_k=CANDIDATES)
+    if not candidates:
         print("The database is empty. Run vector_store.py first.")
         return
 
+    matches = rerank(question, candidates)
     print(f"\nAnswer: {generate_answer(question, matches)}")
-    print("\nRetrieved chunks:")
+    print("\nChunks sent to Claude:")
     for match in matches:
-        print(f"  [{match['score']:.2f}] {match['source']}")
+        print(f"  [{match['rerank_score']:.2f}] {match['source']}")
 
 
 if __name__ == "__main__":
