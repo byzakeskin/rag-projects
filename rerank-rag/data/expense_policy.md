@@ -6,4 +6,4 @@ The daily meal limit is 25 euros for trips inside the country and 45 euros for t
 
 Approved expenses are paid together with the next salary. Expenses above 500 euros also need approval from the finance department.
 
-Employees receive a one-time budget of 300 euros to set up their home office.s
+Employees receive a one-time budget of 300 euros to set up their home office.
